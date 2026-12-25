@@ -1,0 +1,91 @@
+{
+ "jobs": [
+  {
+   "id": "bbbbbbbb-0000-4000-8000-000000000001",
+   "title": "Backend Engineer",
+   "department": "Engineering",
+   "team": "Platform",
+   "employmentType": "FullTime",
+   "location": "London, UK",
+   "secondaryLocations": [
+    {
+     "location": "Dublin",
+     "address": {}
+    }
+   ],
+   "publishedAt": "2026-12-19T00:00:00.000+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {}
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/example-co/bbbbbbbb-0000-4000-8000-000000000001",
+   "applyUrl": "https://jobs.ashbyhq.com/example-co/bbbbbbbb-0000-4000-8000-000000000001/application",
+   "descriptionHtml": "",
+   "descriptionPlain": "",
+   "shouldDisplayCompensationOnJobPostings": true,
+   "compensation": {
+    "compensationTierSummary": "£70K - £90K",
+    "scrapeableCompensationSalarySummary": "£70K - £90K",
+    "compensationTiers": [],
+    "summaryComponents": []
+   }
+  },
+  {
+   "id": "bbbbbbbb-0000-4000-8000-000000000002",
+   "title": "Site Engineer",
+   "department": "Engineering",
+   "team": "Platform",
+   "employmentType": "FullTime",
+   "location": "Remote (US)",
+   "secondaryLocations": [],
+   "publishedAt": "2026-12-02T00:00:00.000+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "address": {
+    "postalAddress": {}
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/example-co/bbbbbbbb-0000-4000-8000-000000000002",
+   "applyUrl": "https://jobs.ashbyhq.com/example-co/bbbbbbbb-0000-4000-8000-000000000002/application",
+   "descriptionHtml": "",
+   "descriptionPlain": "",
+   "shouldDisplayCompensationOnJobPostings": false,
+   "compensation": {
+    "compensationTierSummary": null,
+    "scrapeableCompensationSalarySummary": null,
+    "compensationTiers": [],
+    "summaryComponents": []
+   }
+  },
+  {
+   "id": "bbbbbbbb-0000-4000-8000-000000000003",
+   "title": "Hidden Job",
+   "department": "Engineering",
+   "team": "Platform",
+   "employmentType": "FullTime",
+   "location": "Oslo",
+   "secondaryLocations": [],
+   "publishedAt": "2026-12-02T00:00:00.000+00:00",
+   "isListed": false,
+   "isRemote": false,
+   "workplaceType": "OnSite",
+   "address": {
+    "postalAddress": {}
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/example-co/bbbbbbbb-0000-4000-8000-000000000003",
+   "applyUrl": "https://jobs.ashbyhq.com/example-co/bbbbbbbb-0000-4000-8000-000000000003/application",
+   "descriptionHtml": "",
+   "descriptionPlain": "",
+   "shouldDisplayCompensationOnJobPostings": false,
+   "compensation": {
+    "compensationTierSummary": null,
+    "scrapeableCompensationSalarySummary": null,
+    "compensationTiers": [],
+    "summaryComponents": []
+   }
+  }
+ ],
+ "apiVersion": "1"
+}

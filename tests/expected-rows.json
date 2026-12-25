@@ -1,0 +1,86 @@
+[
+ {
+  "source": "greenhouse",
+  "board": "example-co",
+  "job_id": "8000000001",
+  "title": "Data Engineer",
+  "location": "Berlin, Germany",
+  "workplace": "",
+  "department": "",
+  "salary": "90000 - 120000 USD",
+  "posted": "2026-12-02",
+  "url": "https://job-boards.greenhouse.io/example-co/jobs/8000000001"
+ },
+ {
+  "source": "greenhouse",
+  "board": "example-co",
+  "job_id": "8000000002",
+  "title": "Développeur Web",
+  "location": "Paris; Lyon",
+  "workplace": "",
+  "department": "",
+  "salary": "",
+  "posted": "2026-11-15",
+  "url": "https://job-boards.greenhouse.io/example-co/jobs/8000000002"
+ },
+ {
+  "source": "greenhouse",
+  "board": "example-co",
+  "job_id": "8000000003",
+  "title": "'=Support Agent",
+  "location": "",
+  "workplace": "",
+  "department": "",
+  "salary": "25.50 - 30.75 USD; 20 - 28 CAD",
+  "posted": "2026-12-10",
+  "url": "https://job-boards.greenhouse.io/example-co/jobs/8000000003"
+ },
+ {
+  "source": "lever",
+  "board": "example-co",
+  "job_id": "aaaaaaaa-0000-4000-8000-000000000001",
+  "title": "Account Manager",
+  "location": "New York; Boston",
+  "workplace": "hybrid",
+  "department": "Sales",
+  "salary": "80000 - 95000.50 USD per-year-salary",
+  "posted": "2025-12-02",
+  "url": "https://jobs.lever.co/example-co/aaaaaaaa-0000-4000-8000-000000000001"
+ },
+ {
+  "source": "lever",
+  "board": "example-co",
+  "job_id": "aaaaaaaa-0000-4000-8000-000000000002",
+  "title": "Technician, \"Night\" Shift",
+  "location": "Austin",
+  "workplace": "onsite",
+  "department": "Field",
+  "salary": "",
+  "posted": "2024-03-25",
+  "url": "https://jobs.lever.co/example-co/aaaaaaaa-0000-4000-8000-000000000002"
+ },
+ {
+  "source": "ashby",
+  "board": "example-co",
+  "job_id": "bbbbbbbb-0000-4000-8000-000000000001",
+  "title": "Backend Engineer",
+  "location": "London, UK; Dublin",
+  "workplace": "hybrid",
+  "department": "Engineering",
+  "salary": "£70K - £90K",
+  "posted": "2026-12-19",
+  "url": "https://jobs.ashbyhq.com/example-co/bbbbbbbb-0000-4000-8000-000000000001"
+ },
+ {
+  "source": "ashby",
+  "board": "example-co",
+  "job_id": "bbbbbbbb-0000-4000-8000-000000000002",
+  "title": "Site Engineer",
+  "location": "Remote (US)",
+  "workplace": "remote",
+  "department": "Engineering",
+  "salary": "",
+  "posted": "2026-12-02",
+  "url": "https://jobs.ashbyhq.com/example-co/bbbbbbbb-0000-4000-8000-000000000002"
+ }
+]

@@ -1,0 +1,100 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/example-co/jobs/8000000001",
+   "data_compliance": [],
+   "internal_job_id": 4000000001,
+   "location": {
+    "name": "Berlin, Germany"
+   },
+   "metadata": null,
+   "id": 8000000001,
+   "updated_at": "2026-12-24T09:00:00-05:00",
+   "requisition_id": "R-1",
+   "title": "Senior Data Engineer",
+   "pay_input_ranges": [
+    {
+     "min_cents": 9000000,
+     "max_cents": 12000000,
+     "currency_type": "USD",
+     "title": "Pay range",
+     "blurb": ""
+    }
+   ],
+   "company_name": "Example Co",
+   "first_published": "2026-12-01T23:30:00-05:00",
+   "language": "en",
+   "application_deadline": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/example-co/jobs/8000000002",
+   "data_compliance": [],
+   "internal_job_id": 4000000002,
+   "location": {
+    "name": "Paris; Lyon"
+   },
+   "metadata": null,
+   "id": 8000000002,
+   "updated_at": "2026-12-20T09:00:00-05:00",
+   "requisition_id": "R-1",
+   "title": "Développeur  Web",
+   "pay_input_ranges": [],
+   "company_name": "Example Co",
+   "first_published": "2026-11-15T10:00:00-05:00",
+   "language": "en",
+   "application_deadline": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/example-co/jobs/8000000003",
+   "data_compliance": [],
+   "internal_job_id": 4000000003,
+   "location": null,
+   "metadata": null,
+   "id": 8000000003,
+   "updated_at": "2026-12-20T09:00:00-05:00",
+   "requisition_id": "R-1",
+   "title": "=Support Agent",
+   "pay_input_ranges": [
+    {
+     "min_cents": 2550,
+     "max_cents": 3075,
+     "currency_type": "USD",
+     "title": "Zone 1",
+     "blurb": ""
+    },
+    {
+     "min_cents": 2000,
+     "max_cents": 2800,
+     "currency_type": "CAD",
+     "title": "Zone 2",
+     "blurb": ""
+    }
+   ],
+   "company_name": "Example Co",
+   "first_published": "2026-12-10T08:00:00-05:00",
+   "language": "en",
+   "application_deadline": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/example-co/jobs/8000000004",
+   "data_compliance": [],
+   "internal_job_id": 4000000004,
+   "location": {
+    "name": "Remote, Canada"
+   },
+   "metadata": null,
+   "id": 8000000004,
+   "updated_at": "2026-12-20T09:00:00-05:00",
+   "requisition_id": "R-1",
+   "title": "Product Designer",
+   "pay_input_ranges": [],
+   "company_name": "Example Co",
+   "first_published": "2026-12-24T12:00:00-05:00",
+   "language": "en",
+   "application_deadline": null
+  }
+ ],
+ "meta": {
+  "total": 4
+ }
+}

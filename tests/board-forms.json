@@ -1,0 +1,91 @@
+{
+ "good": [
+  [
+   "greenhouse:example-co",
+   "greenhouse",
+   "example-co"
+  ],
+  [
+   "  Lever : example-co ",
+   "lever",
+   "example-co"
+  ],
+  [
+   "lever-eu:example-co",
+   "lever-eu",
+   "example-co"
+  ],
+  [
+   "ashby:Example Co",
+   "ashby",
+   "Example Co"
+  ],
+  [
+   "ashby:Example%20Co",
+   "ashby",
+   "Example Co"
+  ],
+  [
+   "https://boards.greenhouse.io/example-co",
+   "greenhouse",
+   "example-co"
+  ],
+  [
+   "https://job-boards.greenhouse.io/example-co/jobs/8000000001",
+   "greenhouse",
+   "example-co"
+  ],
+  [
+   "https://boards.greenhouse.io/embed/job_board?for=example-co",
+   "greenhouse",
+   "example-co"
+  ],
+  [
+   "https://boards.greenhouse.io/embed/job_board/js?b=1&for=example-co",
+   "greenhouse",
+   "example-co"
+  ],
+  [
+   "https://boards-api.greenhouse.io/v1/boards/example-co/jobs",
+   "greenhouse",
+   "example-co"
+  ],
+  [
+   "jobs.lever.co/example-co",
+   "lever",
+   "example-co"
+  ],
+  [
+   "https://jobs.lever.co/example-co/aaaaaaaa-0000-4000-8000-000000000001?source=x",
+   "lever",
+   "example-co"
+  ],
+  [
+   "https://api.lever.co/v0/postings/example-co?mode=json",
+   "lever",
+   "example-co"
+  ],
+  [
+   "https://jobs.eu.lever.co/example-co",
+   "lever-eu",
+   "example-co"
+  ],
+  [
+   "https://jobs.ashbyhq.com/Example%20Co/",
+   "ashby",
+   "Example Co"
+  ],
+  [
+   "https://api.ashbyhq.com/posting-api/job-board/example-co",
+   "ashby",
+   "example-co"
+  ]
+ ],
+ "bad": [
+  "example-co",
+  "greenhouse:",
+  "https://www.example.com/careers",
+  "https://boards.greenhouse.io/embed/job_board",
+  "https://www.example.com/jobs.lever.co/example-co"
+ ]
+}

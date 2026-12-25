@@ -1,0 +1,36 @@
+[
+ {
+  "additionalPlain": "",
+  "additional": "",
+  "categories": {
+   "commitment": "Full-time",
+   "location": "New York",
+   "team": "Field",
+   "allLocations": [
+    "New York",
+    "Boston"
+   ],
+   "department": "Sales"
+  },
+  "createdAt": 1764633600000,
+  "descriptionPlain": "",
+  "description": "",
+  "id": "aaaaaaaa-0000-4000-8000-000000000001",
+  "lists": [],
+  "text": "Account Manager",
+  "country": "US",
+  "workplaceType": "hybrid",
+  "opening": "",
+  "openingPlain": "",
+  "descriptionBody": "",
+  "descriptionBodyPlain": "",
+  "hostedUrl": "https://jobs.lever.co/example-co/aaaaaaaa-0000-4000-8000-000000000001",
+  "applyUrl": "https://jobs.lever.co/example-co/aaaaaaaa-0000-4000-8000-000000000001/apply",
+  "salaryRange": {
+   "currency": "USD",
+   "interval": "per-year-salary",
+   "min": 80000,
+   "max": 95000.5
+  }
+ }
+]
