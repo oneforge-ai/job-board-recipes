@@ -284,6 +284,7 @@ isRemote True - workplaceType Remote - 25 jobs
 ```
 
 **The fix:** read `workplaceType`. The [API page of Ashby](https://developers.ashbyhq.com/docs/public-job-posting-api) says this too.
+Not each job has it: the [README](README.md#what-is-in-a-row) has a count of jobs without it.
 
 ### 14. The pay is absent until you ask
 

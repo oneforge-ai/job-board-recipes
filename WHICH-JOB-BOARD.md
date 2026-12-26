@@ -5,14 +5,13 @@ board. You can find it by hand on the careers page of the company.
 
 ## 1. Open one job, and read the address
 
-Open the careers page of the company. Then open one job. Look at the address in the browser:
+Open the careers page of the company. Then open one job. Look at the address in the browser.
+Find the start of the address in this list, and write the words of its line:
 
-| The address starts with | Write this |
-| --- | --- |
-| `https://boards.greenhouse.io/NAME/` or `https://job-boards.greenhouse.io/NAME/` | `greenhouse:NAME` |
-| `https://jobs.lever.co/NAME/` | `lever:NAME` |
-| `https://jobs.eu.lever.co/NAME/` | `lever-eu:NAME` |
-| `https://jobs.ashbyhq.com/NAME/` | `ashby:NAME` |
+- Write `greenhouse:NAME` for `https://boards.greenhouse.io/NAME/` or `https://job-boards.greenhouse.io/NAME/`
+- Write `lever:NAME` for `https://jobs.lever.co/NAME/`
+- Write `lever-eu:NAME` for `https://jobs.eu.lever.co/NAME/`
+- Write `ashby:NAME` for `https://jobs.ashbyhq.com/NAME/`
 
 An example: the address of a job at GitLab starts with
 `https://job-boards.greenhouse.io/gitlab/`, so you write `greenhouse:gitlab`. The recipes
@@ -26,7 +25,7 @@ The recipes cannot read an address on `eu.greenhouse.io`.
 - **The address has `gh_jid=`:** the company uses Greenhouse. Find the name with the next step.
 - **Look into the page:** right-click on the page, and choose "View page source". Search the text for
   `greenhouse.io`, `lever.co`, and `ashbyhq.com`. The name of the board comes after the address, as in the
-  table above, or after `for=`.
+  list above, or after `for=`.
 - **Click on "Apply":** the page with the form can have the address of the job board.
 
 If you find none of the three, the company can use a different system. The recipes cannot read it.
@@ -35,12 +34,14 @@ If you find none of the three, the company can use a different system. The recip
 
 Put the name into one of these addresses. Then open the address in the browser:
 
-| Source | Address | What you see |
-| --- | --- | --- |
-| Greenhouse | `https://boards-api.greenhouse.io/v1/boards/NAME` | the name of the company, for example `{"name":"GitLab","content":""}` |
-| Lever | `https://api.lever.co/v0/postings/NAME?mode=json&limit=1` | one job |
-| Lever, European instance | `https://api.eu.lever.co/v0/postings/NAME?mode=json&limit=1` | one job |
-| Ashby | `https://api.ashbyhq.com/posting-api/job-board/NAME` | all jobs |
+- **Greenhouse:** `https://boards-api.greenhouse.io/v1/boards/NAME`\
+  You see the name of the company, for example `{"name":"GitLab","content":""}`.
+- **Lever:** `https://api.lever.co/v0/postings/NAME?mode=json&limit=1`\
+  You see one job.
+- **Lever, European instance:** `https://api.eu.lever.co/v0/postings/NAME?mode=json&limit=1`\
+  You see one job.
+- **Ashby:** `https://api.ashbyhq.com/posting-api/job-board/NAME`\
+  You see all jobs.
 
 For Greenhouse, `content` can hold a long text. Look only at `name`.
 

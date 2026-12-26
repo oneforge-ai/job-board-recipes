@@ -16,8 +16,12 @@ second run adds only the jobs that are new.
 
 ## Try it
 
-Download [`python/job_boards.py`](python/job_boards.py). On the file page, click the icon **Download raw file** in the upper-right
-corner of the file view. Then run this command in the folder of the file. [The steps](python/README.md) show how to open
+Download [`python/job_boards.py`](python/job_boards.py). Open the page of the file, and then:
+
+- **On a laptop or a desktop computer:** click the icon **Download raw file**. It is at the top right of the box with the code, in the group with **Raw**.
+- **On a phone:** tap the menu **...** at the top right of the box with the code. Then tap **Download**.
+
+Then run this command on your computer, in the folder of the file. [The steps](python/README.md) show how to open
 a terminal there.
 
 ```bash
@@ -46,12 +50,15 @@ Before you run it with your own companies, first delete `jobs.csv`, because it h
 | `job_id` | `8000000001` | yes | yes | yes |
 | `title` | Data Engineer | yes | yes | yes |
 | `location` | London, UK; Dublin | yes | yes | yes |
-| `workplace` | `hybrid` | always empty | yes | yes |
+| `workplace` | `hybrid` | always empty | yes | if the company gives it |
 | `department` | Engineering | always empty | yes | yes |
 | `salary` | 90000 - 120000 USD | if the company gives it | if the company gives it | if the company gives it |
 | `posted` | 2026-12-02 | yes | yes | yes |
 | `url` | the page of the job | yes | yes | yes |
 | `first_seen` | 2026-12-24 | yes | yes | yes |
+
+On 2026-12-26, 213 of 641 rows from three Ashby job boards had an empty `workplace`: 0 of 178 at `ashby:ramp`,
+148 of 289 at `ashby:mistral.ai`, and 65 of 174 at `ashby:notion`.
 
 `posted` and `first_seen` are days in UTC. The recipes do not save the text of a job.
 
@@ -68,6 +75,9 @@ The [API page of Lever](https://github.com/lever/postings-api) does not list thi
 We made these recipes. We also make a paid tool for the same three job boards:
 [Greenhouse, Lever & Ashby Jobs Scraper](https://apify.com/thanhnx12/ats-jobs) in the Apify Store.
 So we earn money if you use it.
+
+You need an Apify account. You need no login at the job boards.
+The free recipes need no account.
 
 **The free recipes are enough if:**
 

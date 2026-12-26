@@ -7,8 +7,14 @@ place of `python3` (not tested).
 ## Steps
 
 1. Make an empty folder with the name `jobs` in your home folder. Open the page of
-   [`job_boards.py`](job_boards.py), and click the icon **Download raw file** in the upper-right corner of the file view.
-   Then put the file into the folder.
+   [`job_boards.py`](job_boards.py), and get the file:
+
+   - **On a laptop or a desktop computer:** click the icon **Download raw file**. It is at the top right of the box
+     with the code, in the group with **Raw**.
+   - **On a phone:** tap the menu **...** at the top right of the box with the code. Then tap **Download**. We tried
+     this in a browser with the width of a phone, and not on a real phone.
+
+   Then put the file into the folder. The next steps need a computer with Python.
 2. Open a terminal. Then go to the folder, and check that Python is there, with the line of your system:
 
    | System | Go to the folder | Check Python |

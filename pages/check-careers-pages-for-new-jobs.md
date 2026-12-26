@@ -9,8 +9,13 @@ The script adds one row to a CSV file for each job that it did not see before.
 
 ## Steps
 
-1. Make the folder `jobs` in your home folder. Open the page of [`job_boards.py`](../python/job_boards.py), and click the icon
-   **Download raw file** in the upper-right corner of the file view. Then put the file into the folder.
+1. Make the folder `jobs` in your home folder. Open the page of [`job_boards.py`](../python/job_boards.py), and get the file:
+
+   - **On a laptop or a desktop computer:** click the icon **Download raw file**. It is at the top right of the box
+     with the code, in the group with **Raw**.
+   - **On a phone:** tap the menu **...** at the top right of the box with the code. Then tap **Download**.
+
+   Then put the file into the folder. The next steps need a computer with Python.
    [The steps of the recipe](../python/README.md) show how to open a terminal there, and how to check Python.
 2. Make the file `boards.txt` in the same folder. Write one job board on each line, as a short name or as an address:
 

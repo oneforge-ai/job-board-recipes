@@ -26,7 +26,10 @@ one schema, and a free Python script does the work.
 
 ## Get the table
 
-Put the file [`job_boards.py`](../python/job_boards.py) into an empty folder. [The steps of the recipe](../python/README.md) show how to download it.
+Put the file [`job_boards.py`](../python/job_boards.py) into an empty folder.
+To download it, open the page of the file. On a laptop, click the icon **Download raw file**.
+On a phone, tap the menu **...** at the top right of the box with the code, and then tap **Download**.
+[The steps of the recipe](../python/README.md) show more.
 Then run it with one board or more:
 
 ```bash
@@ -68,6 +71,9 @@ salary         95 of 246    0 of 315  165 of 178
 posted        246 of 246  315 of 315  178 of 178
 url           246 of 246  315 of 315  178 of 178
 ```
+
+These counts are for three boards only. An Ashby company does not always give a `workplace`. On 2026-12-26,
+148 of 289 rows of `ashby:mistral.ai` and 65 of 174 rows of `ashby:notion` had none.
 
 **Lever:** do not use the rows of Lever to train or fine-tune AI models.
 

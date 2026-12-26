@@ -9,8 +9,9 @@ job. An id only in the old file is a removed job.
 
 The commands are for Linux. We did not test them on macOS or on Windows.
 
-1. Put the file [`job_boards.py`](../python/job_boards.py) into an empty folder. [The steps of the recipe](../python/README.md)
-   show how to download it. You need Python 3.7 or later and no package.
+1. Put the file [`job_boards.py`](../python/job_boards.py) into an empty folder. To download it, open the page of the file. On a laptop, click the icon **Download raw file**.
+   On a phone, tap the menu **...** at the top right of the box with the code, and then tap **Download**.
+   [The steps of the recipe](../python/README.md) show more. You need Python 3.7 or later and no package.
 2. Make the file `compare.py` in the same folder:
 
    ```bash

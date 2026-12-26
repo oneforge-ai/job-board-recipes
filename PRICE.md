@@ -1,7 +1,9 @@
 # What you pay for in our paid tool
 
 We make the paid tool [Greenhouse, Lever & Ashby Jobs Scraper](README.md#when-the-free-recipes-are-enough-and-when-a-paid-tool-is-better), and we earn money if you use it.
-The free recipes of this repository cost nothing.
+The free recipes of this repository cost nothing, and they need no account.
+
+The paid tool runs in the Apify Store. You need an Apify account. You need no login at the job boards.
 
 You pay for each job row (the event "Job"). Nothing else is charged: not the start of a run, not a company, and not a company that fails.
 

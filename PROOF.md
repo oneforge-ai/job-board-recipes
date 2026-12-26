@@ -12,7 +12,8 @@ UTC+7, if a line does not say something else. The numbers of jobs change each da
 | A second run adds 0 rows | the same command again | 0 rows, the file did not change, 5.772 s, start at 01:34:02 |
 | A second run with the same answers adds 0 rows, and a new job adds 1 row, for both recipes | `python3 -B tests/run.py` | the tests `a second run with the same answers adds 0 rows` and `a run with one new job adds 1 row and keeps the old rows`, ok |
 | The two recipes give the same rows for the stored answers of the tests | `python3 -B tests/run.py` | both compare their rows with `tests/expected-rows.json`, ok |
-| `workplace` and `department` are empty for Greenhouse, and not for Lever and Ashby | a count of the filled cells in the file of the first run | Greenhouse 0 of 246, Lever 315 of 315, Ashby 178 of 178 |
+| `workplace` and `department` are empty for Greenhouse. Lever and Ashby had both in each row of the first run | a count of the filled cells in the file of the first run | Greenhouse 0 of 246, Lever 315 of 315, Ashby 178 of 178 |
+| An Ashby company does not always give a `workplace` | the two commands of [the Ashby count](#the-ashby-count) | 213 of 641 rows had an empty `workplace`: Ramp 0 of 178, Mistral 148 of 289, Notion 65 of 174. 2026-12-26, 07:54 |
 | `title`, `location`, `posted`, and `url` are filled in each row of the three boards | a count of the filled cells in `jobs.csv` of the test with a new user, which ran the command of the first row at 01:49 | Greenhouse 246 of 246, Lever 315 of 315, Ashby 178 of 178, for each of the four columns |
 | For Lever, `posted` comes from the field `createdAt` | `python/job_boards.py` and `google-sheets/JobBoards.gs`, then `python3 -B tests/run.py` | both recipes read `createdAt`. `The day on which the company made the job` is our reading of the name of the field: no source says it |
 | A company can give a salary on each source | the same count, and `https://api.eu.lever.co/v0/postings/engelvoelkers?mode=json&limit=1` | Greenhouse 95 of 246, Ashby 165 of 178, Lever 0 of 315 at Palantir, but 1 of 1 at Engel & Völkers (`salaryRange`) |
@@ -22,10 +23,44 @@ UTC+7, if a line does not say something else. The numbers of jobs change each da
 | The tests use no network | `strace -f -e trace=connect -o trace.txt python3 -B tests/run.py`, then `grep -c 'connect(' trace.txt` | 0 |
 | The version of Python in the test | `python3 --version` | 3.12.3 on Linux |
 | The line for `cron` | its command, by hand with `/bin/sh -c`, two times, in a trial folder, with only `HOME`, `PATH=/usr/bin:/bin`, `SHELL`, and two variables of Python that give the stored answers of `tests/answers/day-1` in place of the network | exit code 0 two times; `run.log` has 7 new rows, then 0. No cron job was installed |
-| The button **Download raw file** | [Downloading files from GitHub](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-files-from-github), "Downloading a single file" | the page names this icon in the upper-right corner of the file view |
+| The icon **Download raw file** on a laptop | the public page of `python/job_boards.py` with no login, in Chromium at a width of 1280, and one click on the icon. 2026-12-26 | the click saved `job_boards.py` with the bytes of the public file. The [page of GitHub](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-files-from-github) names this icon too |
+| The menu **...** and **Download** on a phone | the same page at a width of 390, with the client name of a phone browser, and one tap on each | the tap saved `job_boards.py` with the bytes of the public file. Not tried on a real phone. 2026-12-26 |
 | The command `py` on Windows, and the download page of Python | [Using Python on Windows](https://docs.python.org/3/using/windows.html) | the page names `python`, `py`, and python.org/downloads. We did not run them on Windows |
 
 Do not use the rows of Lever to train or fine-tune AI models.
+
+## The Ashby count
+
+The first command ran one time in a new, empty folder, on 2026-12-26 at 07:54. It wrote 641 rows.
+
+```bash
+python3 job_boards.py ashby:ramp ashby:mistral.ai ashby:notion
+```
+
+The second command counted the rows with an empty `workplace`:
+
+```bash
+python3 - <<'END'
+import collections, csv
+total, empty = collections.Counter(), collections.Counter()
+for row in csv.DictReader(open("jobs.csv", newline="", encoding="utf-8-sig")):
+    total[row["board"]] += 1
+    if not row["workplace"]:
+        empty[row["board"]] += 1
+for board in total:
+    print(board, "empty", empty[board], "of", total[board])
+print("all", sum(empty.values()), "of", sum(total.values()))
+END
+```
+
+```text
+ramp empty 0 of 178
+mistral.ai empty 148 of 289
+notion empty 65 of 174
+all 213 of 641
+```
+
+We then deleted `jobs.csv`.
 
 ## The traps
 
